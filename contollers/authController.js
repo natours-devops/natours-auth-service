@@ -7,7 +7,7 @@ const catchAsync = require("../utils/catchAsync");
 const AppError = require("../utils/appError");
 
 const NOTIFICATION_URL =
-  process.env.NOTIFICATION_SERVICE_URL || "http://localhost:3005";
+  process.env.NOTIFICATION_SERVICE_URL;
 
 const signToken = (id) =>
   jwt.sign({ id }, process.env.JWT_SECRET, {
