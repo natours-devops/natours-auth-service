@@ -9,6 +9,7 @@ const cors = require('cors');
 const AppError = require('./utils/appError');
 const globalErrorHandler = require('./contollers/errorController');
 const userRouter = require('./routes/userRoutes');
+const healthCheck = require('./utils/healthCheck');
 
 const app = express();
 
@@ -29,6 +30,8 @@ app.use(mongoSanitize());
 app.use(xss());
 
 app.use(express.static(`${__dirname}/public`));
+
+app.get('/health', healthCheck('auth-service'));
 
 app.use('/api/v1/users', userRouter);
 
