@@ -6,10 +6,12 @@
     "node": ">=22.0.0"
   },
   "scripts": {
+    "test": "node --test",
     "start": "node server.js",
     "dev": "nodemon server.js"
   },
   "dependencies": {
+    "@aws-sdk/client-secrets-manager": "^3.1175.0",
     "axios": "^1.7.2",
     "bcryptjs": "^2.4.3",
     "cookie-parser": "^1.4.7",
