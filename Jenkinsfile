@@ -34,16 +34,6 @@ pipeline {
             }
         }
 
-        stage('Install Dependencies') {
-            steps {
-                sh '''
-                    node --version
-                    npm --version
-                    npm ci
-                '''
-            }
-        }
-
         stage('Docker Build') {
             steps {
                 sh '''
