@@ -8,6 +8,10 @@ pipeline {
         buildDiscarder(logRotator(numToKeepStr: '10'))
         skipDefaultCheckout(true)
     }
+    
+    triggers {
+        githubPush()
+    }
 
     environment {
         AWS_REGION     = 'us-east-1'
