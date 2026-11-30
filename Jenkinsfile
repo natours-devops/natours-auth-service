@@ -85,7 +85,7 @@ pipeline {
 
     post {
         success {
-            echo 'Auth Service CI pipeline completed successfully!'
+            echo 'auth-service CI pipeline completed successfully!'
         }
 
         failure {
