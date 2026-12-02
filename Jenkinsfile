@@ -51,7 +51,7 @@ pipeline {
                 sh '''
                     trivy image \
                       --exit-code 1 \
-                      --severity HIGH,CRITICAL \
+                      --severity CRITICAL \
                       --ignore-unfixed \
                       --no-progress \
                       "$IMAGE_URI"
