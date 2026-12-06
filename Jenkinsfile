@@ -122,7 +122,7 @@ pipeline {
                             git pull --rebase origin main
                             git push origin HEAD:main
 
-                            echo "GitOps repository updated!"
+                            echo "GitOps repository updated successfully!"
                         '''
                     }
                 }
